@@ -1,20 +1,20 @@
 {
-  "name": "harness_python_sdk",
-  "package": "harness_python_sdk",
-  "version": "1.0.0",
-  "title": "مكتبة harness_python_sdk — مكتبة harness_python_sdk للغة APL للغة APL",
-  "description": "مكتبة harness_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة harness_python_sdk.",
-  "entry": "harness_python_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "harness_python_sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "harness_python_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-harness_python_sdk"
+ "name": "harness_python_sdk",
+ "package": "harness_python_sdk",
+ "version": "1.0.0",
+ "title": "مكتبة harness_python_sdk للغة APL",
+ "description": "مكتبة harness_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة harness_python_sdk.",
+ "entry": "harness_python_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "harness_python_sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "harness_python_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-harness_python_sdk"
 }
