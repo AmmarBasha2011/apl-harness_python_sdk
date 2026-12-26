@@ -3,14 +3,15 @@
   "package": "harness_python_sdk",
   "version": "1.0.0",
   "title": "مكتبة harness_python_sdk للغة APL",
-  "description": "أتمتة منصة Harness بأسماء عربية: أنشطة الموافقات وإضافتها.",
+  "description": "أتمتة منصة Harness بأسماء عربية: أنشطة الموافقات وإضافتها. Declares nothing; the prerequisites found so far by successive imports are six, urllib3 and certifi.",
   "entry": "harness_python_sdk_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
     "harness_python_sdk",
     "six",
-    "urllib3"
+    "urllib3",
+    "certifi"
   ],
   "libraries": [],
   "keywords": [
