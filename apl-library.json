@@ -9,7 +9,8 @@
   "python": ">=3.9",
   "requires": [
     "harness_python_sdk",
-    "six"
+    "six",
+    "urllib3"
   ],
   "libraries": [],
   "keywords": [
